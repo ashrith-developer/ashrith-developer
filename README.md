@@ -1,4 +1,4 @@
-I'm currently working on<br>Full-stack AI applications using FastAPI, React, and LLMs<br>Backend systems with Python, Node.js, Docker, and REST APIs<br>Strengthening my Data Structures & Algorithms skills through LeetCode<br><br> I'm looking to collaborate on<br>Open-source backend projects<br>AI/ML and Generative AI applications<br>Scalable web applications and cloud-based solutions<br><br>I'm looking for help with<br>Distributed Systems<br>Kubernetes and Cloud Architecture<br>Large-scale system design and performance optimization<br><br> I'm currently learning<br>System Design<br>Kafka & Event-Driven Architecture<br>Microservices<br>LangChain, LangGraph & AI Agents<br>AWS/GCP Cloud Technologies<br><br>Ask me about<br>Python<br>FastAPI & Django<br>REST APIs<br>Machine Learning & Deep Learning<br>Backend Development<br>Data Structures & Algorithms<br><br>Fun fact<br>I enjoy breaking down complex systems to understand how they work under the hood, whether it's a compiler, distributed system, or an AI model.
+
 
 
 ## 🌐 Socials:
